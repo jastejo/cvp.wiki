@@ -1,1 +1,1 @@
-Modified pulse method is used for Reservoir flood routing
+Muskingum method for channel routing
