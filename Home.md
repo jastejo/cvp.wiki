@@ -9,6 +9,8 @@ Where K and x are coefficients. The coefficient is known as K is known as storag
 It is attempted to calculate the values of k and x for the observed inflow and outflow hydrographs in a river reach using Python programming.
 
 
+Reservoir routing: In reservoir routing  the effect of a flood wave entering   reservoir studied.Knowing the storage-elevation of the reservoir and out flow-elevation  relations of the spillways and other outlet structures ,the effect of flood wave on the reservoir studied. Modified pulse method is generally used for reservoir routing 
+
 
 
 
